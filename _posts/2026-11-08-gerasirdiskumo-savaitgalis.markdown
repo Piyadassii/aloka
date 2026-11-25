@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Geraširdiškumo savaitgalis | Meditacijos tylos stovykla
+title: LAUKIANČIŲJŲ SĄRAŠAS || Geraširdiškumo savaitgalis | Meditacijos tylos stovykla
 date: 2026-11-08
 tags: renginiai atsiskyrimai
 categories: [renginiai atsiskyrimai]
@@ -9,6 +9,8 @@ post_image: "/assets/img/blog/gerasirdiskumo_savaitgalis_2026.jpg"
 permalink: "/gerasirdiskumo_savaitgalis_2026.html"
 ---
 ### Geraširdiškumo savaitgalis | Meditacijos tylos stovykla
+
+**VIETŲ NEBĖRA, tačiau galima registruotis į LAUKIANČIŲJŲ SĄRAŠĄ**
 
 Ši tylos stovykla bus skirta geraširdiškumui ugdyti. Praktikuosime geraširdiškumo (mettā) meditaciją nukreiptą į save ir kitus. Mokysimės atsiverti tam, ką jaučiame patys ir ką jaučia kiti, be pasipriešinimo ar teisimo, bet su priėmimu ir meile.
 Geraširdiškumas (mettā) nukreipia gyvenimą ramybės ir laimės čia ir dabar link. Jis gydo širdį. Jis neša meilę ir šviesą į mūsų gyvenimus ir pasaulį. Mettos pagalba galime po truputį šalinti kenksmingą nepilnavertiškumo kompleksą, kuris trukdo mums būti pozityviems, galime keisti polinkį į tokias būsenas, kaip: abejones savimi, savęs gailėjimąsi, savikritiškumą, pyktį, neapykantą, pagiežą, pavydą, panieką, nepagarbą ir daugelį kitų – į savęs ir kitų nuoširdų besąlygišką priėmimą ir geraširdiškumą visų būtybių atžvilgiu.
@@ -76,8 +78,10 @@ Mokėjimo paskirtis: auka
 
 📧 **REGISTRACIJA**
 
-\- norėdami užsiregistruoti, užpildykite <a href="https://forms.gle/S3Qnsuihkog6awKb7" target="blank">šią anketą</a>.\
-\- vietų skaičius labai ribotas. Prašome elgtis atsakingai ir registruotis tik, jei tikrai planuojate dalyvauti. Jei atsitiktų kažkas nenumatyto ir dalyvauti nebegalėtumėte, prašome tuoj pat mums apie tai pranešti, kad kiti galėtų pasinaudoti jūsų vieta.
+Norėdami užsiregistruoti į laukiančiųjų sąraša, užpildykite <a href="https://forms.gle/S3Qnsuihkog6awKb7" target="blank">**šią anketą**</a>.
+
+<!-- \- norėdami užsiregistruoti, užpildykite <a href="https://forms.gle/S3Qnsuihkog6awKb7" target="blank">šią anketą</a>.\
+\- vietų skaičius labai ribotas. Prašome elgtis atsakingai ir registruotis tik, jei tikrai planuojate dalyvauti. Jei atsitiktų kažkas nenumatyto ir dalyvauti nebegalėtumėte, prašome tuoj pat mums apie tai pranešti, kad kiti galėtų pasinaudoti jūsų vieta. -->
 
 📮 **VIETA**
 
