@@ -19,6 +19,19 @@ permalink: "/:title"
 
 
 # Build settings
+# Keep build dependencies out of the generated site.
+# Jekyll 3 replaces the default exclude list, so retain its standard entries.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - package.json
+  - package-lock.json
+
 markdown: kramdown
 theme: minima
 plugins:
