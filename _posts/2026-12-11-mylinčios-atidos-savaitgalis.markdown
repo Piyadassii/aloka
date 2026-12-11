@@ -12,7 +12,7 @@ permalink: "/atidos_savaitgalis_sausis_2027.html"
 
 <!-- **VIETŲ NEBĖRA, tačiau galima registruotis į LAUKIANČIŲJŲ SĄRAŠĄ** -->
 
-Ši tylos stovykla bus skirta atidai puoselėti. Puoselėsime sąmoningą dėmėsį kartu su kitais dviem išlaisvinančiais kelio veiksniais – geraširdiškumu ir išmintimi. Akimirka po akimirkos mokysimės būti su tuo, kas mus aplanko, nuo to nebėgdami, tam nesipriešindami ir į tai nesikibdami. Praktikuosimės ne versdami savo protą išbūti ar paleisti, bet žvelgdami į patirtį su aiškiu supratimu ir mylinčiomis akimis. 
+Ši tylos stovykla bus skirta atidai puoselėti. Puoselėsime sąmoningą dėmėsį kartu su kitais dviem išlaisvinančiais kelio veiksniais – geraširdiškumu ir išmintimi. Akimirką po akimirkos mokysimės būti su tuo, kas mus aplanko, nuo to nebėgdami, tam nesipriešindami ir į tai nesikibdami. Praktikuosimės ne versdami savo protą išbūti ar paleisti, bet žvelgdami į patirtį su aiškiu supratimu ir mylinčiomis akimis. 
 Laikas vienumoje, kurį dovanojate sau atsiskyrimo metu, padės pamatyti pasaulį kitaip ir pagerinti santykius su savimi ir kitais žmonėmis.
 Atsiskyrimo metu bus išlaikoma budri, įsiklausanti tyla. Ji yra būtina giliam gebėjimui girdėti, galvoti, atidžiam stebėti ir suvokti savo protą ir kūną.
 
