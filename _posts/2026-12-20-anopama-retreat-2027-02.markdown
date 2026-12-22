@@ -5,7 +5,7 @@ date: 2026-12-20
 tags: atsiskyrimai renginiai meditacija
 categories: [atsiskyrimai renginiai meditacija]
 author: piya
-post_image: "/assets/img/blog/anopama_love_2027.jpg"
+post_image: "/assets/img/blog/anopama_love_2027.png"
 permalink: "/anopama_love_2027.html"
 ---
 ## CHOOSING TO LOVE
